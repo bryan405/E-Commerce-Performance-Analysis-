@@ -53,9 +53,7 @@ The operations and marketing questions are only partly answered. See [Data quali
 
 ## Project Workflow
 
-![Strategic Market Entry Assessment Workflow](images/flow%20chart.png)
-
-
+![E-Commerce Analysis Workflow](images/ecommerce_workflow.png)
 
 
 ```mermaid

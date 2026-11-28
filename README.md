@@ -59,29 +59,6 @@ The following workflow illustrates the end-to-end analytical process, from raw e
 ![E-Commerce Data Analysis Workflow](images/flow%20charts.png)
 
 
-
-```mermaid
-flowchart LR
-    A[BigQuery tables] --> B[SQL join and cleaning]
-    B --> C[Power Query transformation]
-    C --> D[DAX measures]
-    D --> E[Power BI dashboards]
-```
-
-Order items are the fact table, joined to products and distribution centers:
-
-```sql
-SELECT
-  oi.order_id, oi.product_id, oi.sale_price, oi.status, oi.created_at,
-  p.cost, p.category, p.department, p.distribution_center_id,
-  dc.name AS distribution_center_name
-FROM `bigquery-public-data.thelook_ecommerce.order_items` AS oi
-LEFT JOIN `bigquery-public-data.thelook_ecommerce.products` AS p
-  ON oi.product_id = p.id
-LEFT JOIN `bigquery-public-data.thelook_ecommerce.distribution_centers` AS dc
-  ON p.distribution_center_id = dc.id;
-```
-
 The documented checks cover missing values, invalid prices, duplicates, status values and total reconciliation.
 
 [SQL cleaning notes](docs/bigquery-data-cleaning.pdf) · [Power BI transformations](docs/power-bi-transformation.pdf) · [Table structures](docs/table-structures.pdf)

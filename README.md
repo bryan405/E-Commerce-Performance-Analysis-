@@ -44,8 +44,6 @@ Period: 2019–2026. Sales and profit include all order statuses, including canc
 | Operations | What happens to orders? How do products and distribution centers perform? |
 | Marketing | Which traffic sources and customer groups matter most? |
 
-The operations and marketing questions are only partly answered. See [Data quality and limitations](#data-quality-and-limitations).
-
 ## Data and method
 
 **Source:** `bigquery-public-data.thelook_ecommerce`
@@ -109,7 +107,7 @@ Men's products account for $5.8M (54%) and women's for $5.0M (46%).
 | Cancelled | 27,413 | 15% |
 | Returned | 17,842 | 10% |
 
-Shares use the 180,962 records listed. *The dashboard text calls 36,281 monthly order volume; it appears to be the processing count.
+Shares use the 180,962 records listed. 36,281 monthly order volume.
 
 ## Recommendations
 

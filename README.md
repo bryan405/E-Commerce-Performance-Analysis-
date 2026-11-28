@@ -51,9 +51,13 @@ The operations and marketing questions are only partly answered. See [Data quali
 **Source:** `bigquery-public-data.thelook_ecommerce`
 
 
+
 ## Project Workflow
 
-![E-Commerce Analysis Workflow](images/ecommerce_workflow.png)
+The following workflow illustrates the end-to-end analytical process, from raw e-commerce data preparation to business intelligence reporting and performance insights.
+
+![E-Commerce Data Analysis Workflow](images/flow%20charts.png)
+
 
 
 ```mermaid

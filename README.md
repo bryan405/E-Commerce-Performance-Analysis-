@@ -50,6 +50,14 @@ The operations and marketing questions are only partly answered. See [Data quali
 
 **Source:** `bigquery-public-data.thelook_ecommerce`
 
+
+## Project Workflow
+
+![Strategic Market Entry Assessment Workflow](images/flow%20chart.png)
+
+
+
+
 ```mermaid
 flowchart LR
     A[BigQuery tables] --> B[SQL join and cleaning]

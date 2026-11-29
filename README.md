@@ -1,13 +1,11 @@
 # E-Commerce Performance Analysis
 
-Sales and order analysis of an online fashion retailer, using SQL in Google BigQuery and dashboards in Power BI.
+Sales and order analysis of an online fashion retailer, using SQL in Google BigQuery and visualization in Power BI.
 
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?logo=googlebigquery&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811)
 ![DAX](https://img.shields.io/badge/DAX-0B5394)
-
-> **Practice project** based on `thelook_ecommerce`, a synthetic public dataset in BigQuery. The results do not describe a real company.
 
 **Prepared by:** Emeka Victor Agbo (Senior Data Analyst) · **Audience:** Leadership, Operations and Marketing
 

@@ -6,7 +6,7 @@ Sales and order analysis of an online fashion retailer, using SQL in Google BigQ
 ![SQL](https://img.shields.io/badge/SQL-336791)
 ![DAX](https://img.shields.io/badge/DAX-0B5394)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811)
-![DAX](https://img.shields.io/badge/DAX-0B5394)
+
 
 **Prepared by:** Emeka Victor Agbo (Senior Data Analyst) ·
 
